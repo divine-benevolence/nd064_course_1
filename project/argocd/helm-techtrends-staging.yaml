@@ -13,7 +13,7 @@ spec:
       valueFiles:
       - values-staging.yaml
     path: project/helm
-    repoURL: https://github.com/karam-nus/nd064_course_1
+    repoURL: https://github.com/divine-benevolence/nd064_course_1
     targetRevision: HEAD
   # Sync policy
   syncPolicy: {}
